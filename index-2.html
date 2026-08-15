@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site de Teste - Load Testing</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 640px;
+      margin: 60px auto;
+      padding: 0 20px;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+    h1 { color: #38bdf8; }
+    .badge {
+      display: inline-block;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 16px;
+      margin-top: 20px;
+    }
+    code {
+      background: #1e293b;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #fbbf24;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎯 Site de Teste de Carga</h1>
+  <p>Esta é uma página estática simples, criada especificamente para você testar
+     ferramentas como Apache Benchmark, JMeter, k6, etc.</p>
+  <div class="badge">
+    <strong>Status:</strong> Online e pronta para receber requisições<br>
+    <strong>Uso:</strong> Aponte seu benchmark para esta URL, sob seu próprio domínio/servidor.
+  </div>
+  <p style="margin-top:30px; font-size: 0.9em; color:#94a3b8;">
+    Página gerada em <code id="ts"></code>
+  </p>
+  <script>
+    document.getElementById('ts').textContent = new Date().toISOString();
+  </script>
+</body>
+</html>
